@@ -3,6 +3,16 @@
 [![](https://img.shields.io/badge/project-Eclipse%20Lyo-blue?color=418eeb)](https://github.com/eclipse/lyo)
 [![Discourse users](https://img.shields.io/discourse/users?color=28bd84&server=https%3A%2F%2Fforum.open-services.net%2F)](https://forum.open-services.net/)
 
+---
+
+> [!CAUTION]
+> # 🚫 Archived
+> This project is no longer maintained. Instead of using OSLC-UI based on Angular and Bootstrap-NG, use the HTMX and Blades CSS that Lyo Designer outputs since v7.
+> 
+> The original documentation is collapsed below for historical reference only.
+
+<details>
+<summary><strong>Click to view the original README</strong></summary>
 
 - [How to use](#how-to-use)
   - [oslc-selector](#oslc-selector)
@@ -106,3 +116,7 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 ## Contributing
 
 See [contributing](https://github.com/eclipse/lyo#contributing) under the main [Eclipse Lyo](https://github.com/eclipse/lyo) repository.
+
+<!-- Paste the existing README content here -->
+
+</details>
